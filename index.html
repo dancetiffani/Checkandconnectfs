@@ -302,6 +302,14 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
 .contact .eyebrow{color:var(--gold-soft)}
 .contact .lead{color:#BFC5D2;max-width:32em;margin:0 auto 40px}
 .contact .btn.ghost{color:var(--cream)}
+/* phone polish: larger words on the visit photo, one-line contact button */
+@media(max-width:900px){
+  .srow .sphoto:has(.visit){width:84vw;max-width:360px}
+  .visit-words{font-size:6.9cqw;top:3%;height:42%}
+  .visit-words svg{width:5.5cqw;height:5.5cqw;margin-bottom:1.5cqw}
+  .visit-words span{font-size:5.2cqw;margin-top:2cqw;padding-top:2cqw}
+}
+@media(max-width:480px){.contact .btn{white-space:nowrap;font-size:.8rem;letter-spacing:.06em;padding-left:18px;padding-right:18px}}
 .details{margin-top:56px;display:flex;flex-wrap:wrap;justify-content:center;gap:34px 56px}
 .details small{display:block;font:500 .72rem/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:12px}
 .details span,.details a{font:500 1.3rem/1.3 var(--serif);color:var(--cream);text-decoration:none}
